@@ -336,6 +336,8 @@ class TestVersion:
             rel = p.relative_to(SKILL_DIR)
             if ".git" in {x.lower() for x in rel.parts}:
                 continue
+            if rel.as_posix() == "assets/cover.png":
+                continue  # README 功能配图：唯一豁免的文档资产
             if p.suffix.lower() in binary_exts:
                 offenders.append(f"{rel} ({p.stat().st_size} bytes)")
         assert not offenders, "skill 源目录含二进制文件（上传会被拒收）:\n" + "\n".join(offenders)

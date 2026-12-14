@@ -1,5 +1,17 @@
 # stock-valuation-screener
 
+<a id="top"></a>
+
+![封面：A 股估值 偏离扫描 — A-Share Valuation Screener](assets/cover.png)
+
+> **中文** · 六类估值偏离维度扫描全市场，生成四件套研报，并形成命中跟踪与知识回写闭环。
+>
+> **English** · Daily A-share valuation-deviation screening across six dimensions, from absolute and relative valuation to historical percentiles, events, ETF premiums and high dividends — with four report formats and hit tracking.
+
+**中文** · [English](#english)
+
+---
+
 > A 股每日估值偏离扫描器 v3.2：收盘后扫描全市场，从 6 类维度筛选"估值偏离机会"，
 > 生成 Excel / Word / PPT / HTML 四件套报告；附热门板块估值、底部异动、主力资金监控、
 > 组合健康度、数据质量评估与轻量回测；扫描结果自动入库 SQLite 并可写入 11 类知识库，
@@ -183,3 +195,5 @@ schtasks /create /tn "StockScreenerDaily" ^
 ## English
 
 **Daily A-share valuation-deviation screener.** After market close, scans the whole market across 6 dimensions: absolute undervaluation (multiples + 3-stage DCF with value-trap filter), relative undervaluation, historical percentile, sentiment events, ETF premium/discount and high-dividend. Ships Excel/Word/PPT/HTML report suites, sector valuation & fund-flow views, portfolio health (HHI), data-quality scoring and light backtesting.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
