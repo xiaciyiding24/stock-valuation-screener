@@ -1,0 +1,70 @@
+{
+  "name": "stock-valuation-screener",
+  "expertType": "agent",
+  "agentName": "stock-valuation-screener",
+  "version": "3.2.0",
+  "description": "A-share daily valuation deviation scanner: scans the whole market after close and picks stocks with valuation-deviation opportunities across 6 dimensions (absolute undervaluation, relative undervaluation, historical percentile, sentiment events, ETF discount-premium, high dividend yield), then generates Excel/Word/PPT/HTML research reports. Covers 2300+ symbols with knowledge-base sync, signal-tracker closed loop, hot-sector analysis, bottom-anomaly monitoring, capital-flow tracking, and demo mode with 759-test offline suite, plus --doctor environment self-check and risk-aware confidence scoring.",
+  "author": {
+    "name": "skill-of-me",
+    "email": "you@example.com"
+  },
+  "agents": [
+    "./agents/stock-valuation-screener.md"
+  ],
+  "homepage": "https://open.workbuddy.cn/docs/expert",
+  "license": "MIT",
+  "keywords": [
+    "stock valuation",
+    "A-share scanner",
+    "undervaluation",
+    "DCF",
+    "ETF discount"
+  ],
+  "displayName": {
+    "en": "A-Share Valuation Scanner",
+    "zh": "A股估值偏离扫描器"
+  },
+  "profession": {
+    "en": "Stock Valuation Analyst",
+    "zh": "股票估值分析师"
+  },
+  "displayDescription": {
+    "en": "Daily A-share valuation scanner with 6-dimension screening, 4-format reports, knowledge-base sync, and signal tracking.",
+    "zh": "A股每日估值偏离扫描：6维度筛选+4格式报告+知识库同步+信号跟踪闭环，覆盖2300+标的。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "08-FinanceInvestment",
+  "defaultInitPrompt": {
+    "zh": "运行每日估值偏离扫描，筛选全市场低估机会并生成报告",
+    "en": "Run daily valuation deviation scan, screen undervalued opportunities and generate reports"
+  },
+  "plugin": "stock-valuation-screener",
+  "tags": [
+    {
+      "en": "Stock Valuation",
+      "zh": "股票估值"
+    },
+    {
+      "en": "Daily Scanner",
+      "zh": "每日扫描"
+    },
+    {
+      "en": "Research Reports",
+      "zh": "研究报告"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "运行每日估值偏离扫描，筛选全市场低估机会并生成报告",
+      "en": "Run daily valuation deviation scan, screen undervalued opportunities and generate reports"
+    },
+    {
+      "zh": "分析热门板块的估值便宜股和补涨候选",
+      "en": "Analyze undervalued stocks in hot sectors and identify catch-up candidates"
+    },
+    {
+      "zh": "监控底部异动和资金流向信号",
+      "en": "Monitor bottom anomaly signals and capital flow trends"
+    }
+  ]
+}

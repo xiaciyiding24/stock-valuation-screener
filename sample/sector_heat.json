@@ -1,0 +1,15 @@
+[
+  {"sector": "人工智能", "pct_change": 3.8, "turnover_rate": 4.5, "up_count": 45, "down_count": 12, "leader_stock": "科大讯飞", "total_mcap": 1820000000000, "volume": 8500000},
+  {"sector": "电子", "pct_change": 2.9, "turnover_rate": 3.2, "up_count": 280, "down_count": 95, "leader_stock": "立讯精密", "total_mcap": 3500000000000, "volume": 32000000},
+  {"sector": "证券", "pct_change": 2.4, "turnover_rate": 2.8, "up_count": 42, "down_count": 8, "leader_stock": "东方财富", "total_mcap": 2400000000000, "volume": 18000000},
+  {"sector": "电池", "pct_change": 2.1, "turnover_rate": 2.6, "up_count": 68, "down_count": 20, "leader_stock": "宁德时代", "total_mcap": 1600000000000, "volume": 9500000},
+  {"sector": "汽车", "pct_change": 1.5, "turnover_rate": 1.8, "up_count": 88, "down_count": 45, "leader_stock": "比亚迪", "total_mcap": 2100000000000, "volume": 12000000},
+  {"sector": "医药", "pct_change": 1.2, "turnover_rate": 1.5, "up_count": 120, "down_count": 60, "leader_stock": "恒瑞医药", "total_mcap": 2800000000000, "volume": 15000000},
+  {"sector": "光伏", "pct_change": 0.8, "turnover_rate": 1.2, "up_count": 55, "down_count": 35, "leader_stock": "隆基绿能", "total_mcap": 900000000000, "volume": 6000000},
+  {"sector": "家电", "pct_change": -0.3, "turnover_rate": 0.9, "up_count": 25, "down_count": 40, "leader_stock": "美的集团", "total_mcap": 1500000000000, "volume": 5500000},
+  {"sector": "食品饮料", "pct_change": -0.6, "turnover_rate": 0.8, "up_count": 30, "down_count": 42, "leader_stock": "伊利股份", "total_mcap": 1200000000000, "volume": 4200000},
+  {"sector": "旅游零售", "pct_change": -0.8, "turnover_rate": 0.7, "up_count": 8, "down_count": 10, "leader_stock": "中国中免", "total_mcap": 400000000000, "volume": 1500000},
+  {"sector": "保险", "pct_change": -1.1, "turnover_rate": 0.6, "up_count": 3, "down_count": 5, "leader_stock": "中国平安", "total_mcap": 1000000000000, "volume": 2800000},
+  {"sector": "白酒", "pct_change": -1.5, "turnover_rate": 0.8, "up_count": 6, "down_count": 12, "leader_stock": "贵州茅台", "total_mcap": 3000000000000, "volume": 3800000},
+  {"sector": "银行", "pct_change": -1.8, "turnover_rate": 0.4, "up_count": 12, "down_count": 30, "leader_stock": "招商银行", "total_mcap": 6000000000000, "volume": 28000000}
+]

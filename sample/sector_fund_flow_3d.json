@@ -1,0 +1,15 @@
+[
+  {"sector": "人工智能", "period": "3d", "main_net_inflow": 3100000000, "main_net_pct": 4.2, "super_net_inflow": 2000000000, "big_net_inflow": 1100000000, "medium_net_inflow": -300000000, "small_net_inflow": -80000000},
+  {"sector": "电子", "period": "3d", "main_net_inflow": 2100000000, "main_net_pct": 2.8, "super_net_inflow": 1300000000, "big_net_inflow": 800000000, "medium_net_inflow": -200000000, "small_net_inflow": -60000000},
+  {"sector": "证券", "period": "3d", "main_net_inflow": -400000000, "main_net_pct": -0.6, "super_net_inflow": -260000000, "big_net_inflow": -140000000, "medium_net_inflow": 40000000, "small_net_inflow": 15000000},
+  {"sector": "电池", "period": "3d", "main_net_inflow": 700000000, "main_net_pct": 1.0, "super_net_inflow": 420000000, "big_net_inflow": 280000000, "medium_net_inflow": -70000000, "small_net_inflow": -20000000},
+  {"sector": "医药", "period": "3d", "main_net_inflow": 900000000, "main_net_pct": 0.5, "super_net_inflow": 520000000, "big_net_inflow": 380000000, "medium_net_inflow": -110000000, "small_net_inflow": -35000000},
+  {"sector": "汽车", "period": "3d", "main_net_inflow": -280000000, "main_net_pct": -0.4, "super_net_inflow": -170000000, "big_net_inflow": -110000000, "medium_net_inflow": 35000000, "small_net_inflow": 12000000},
+  {"sector": "光伏", "period": "3d", "main_net_inflow": 240000000, "main_net_pct": 0.3, "super_net_inflow": 140000000, "big_net_inflow": 100000000, "medium_net_inflow": -30000000, "small_net_inflow": -10000000},
+  {"sector": "家电", "period": "3d", "main_net_inflow": -250000000, "main_net_pct": -0.5, "super_net_inflow": -160000000, "big_net_inflow": -90000000, "medium_net_inflow": 30000000, "small_net_inflow": 10000000},
+  {"sector": "食品饮料", "period": "3d", "main_net_inflow": -620000000, "main_net_pct": -1.0, "super_net_inflow": -400000000, "big_net_inflow": -220000000, "medium_net_inflow": 70000000, "small_net_inflow": 30000000},
+  {"sector": "旅游零售", "period": "3d", "main_net_inflow": -180000000, "main_net_pct": -0.2, "super_net_inflow": -110000000, "big_net_inflow": -70000000, "medium_net_inflow": 20000000, "small_net_inflow": 10000000},
+  {"sector": "保险", "period": "3d", "main_net_inflow": -1000000000, "main_net_pct": -0.8, "super_net_inflow": -650000000, "big_net_inflow": -350000000, "medium_net_inflow": 110000000, "small_net_inflow": 50000000},
+  {"sector": "白酒", "period": "3d", "main_net_inflow": -1500000000, "main_net_pct": -2.0, "super_net_inflow": -980000000, "big_net_inflow": -520000000, "medium_net_inflow": 160000000, "small_net_inflow": 80000000},
+  {"sector": "银行", "period": "3d", "main_net_inflow": -2900000000, "main_net_pct": -1.5, "super_net_inflow": -1900000000, "big_net_inflow": -1000000000, "medium_net_inflow": 300000000, "small_net_inflow": 150000000}
+]

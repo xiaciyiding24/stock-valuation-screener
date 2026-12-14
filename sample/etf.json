@@ -1,0 +1,218 @@
+[
+  {
+    "code": "512010",
+    "name": "医药ETF",
+    "price": 0.412,
+    "iopv": 0.418,
+    "discount_rate": -1.44,
+    "volume": 820000,
+    "type": ""
+  },
+  {
+    "code": "159929",
+    "name": "医药ETF基金",
+    "price": 0.385,
+    "iopv": 0.389,
+    "discount_rate": -1.03,
+    "volume": 350000,
+    "type": ""
+  },
+  {
+    "code": "512170",
+    "name": "医疗ETF",
+    "price": 0.301,
+    "iopv": 0.304,
+    "discount_rate": -0.99,
+    "volume": 260000,
+    "type": ""
+  },
+  {
+    "code": "515790",
+    "name": "光伏ETF",
+    "price": 0.856,
+    "iopv": 0.865,
+    "discount_rate": -1.04,
+    "volume": 410000,
+    "type": ""
+  },
+  {
+    "code": "159857",
+    "name": "光伏龙头ETF",
+    "price": 0.742,
+    "iopv": 0.749,
+    "discount_rate": -0.93,
+    "volume": 180000,
+    "type": ""
+  },
+  {
+    "code": "512880",
+    "name": "证券ETF",
+    "price": 1.032,
+    "iopv": 1.038,
+    "discount_rate": -0.58,
+    "volume": 950000,
+    "type": ""
+  },
+  {
+    "code": "512000",
+    "name": "券商ETF",
+    "price": 0.915,
+    "iopv": 0.919,
+    "discount_rate": -0.44,
+    "volume": 620000,
+    "type": ""
+  },
+  {
+    "code": "512480",
+    "name": "半导体ETF",
+    "price": 1.245,
+    "iopv": 1.244,
+    "discount_rate": 0.08,
+    "volume": 880000,
+    "type": ""
+  },
+  {
+    "code": "159995",
+    "name": "芯片ETF",
+    "price": 1.102,
+    "iopv": 1.105,
+    "discount_rate": -0.27,
+    "volume": 720000,
+    "type": ""
+  },
+  {
+    "code": "512760",
+    "name": "芯片ETF基金",
+    "price": 0.988,
+    "iopv": 0.987,
+    "discount_rate": 0.1,
+    "volume": 310000,
+    "type": ""
+  },
+  {
+    "code": "512690",
+    "name": "白酒ETF",
+    "price": 0.921,
+    "iopv": 0.914,
+    "discount_rate": 0.77,
+    "volume": 540000,
+    "type": ""
+  },
+  {
+    "code": "159867",
+    "name": "食品饮料ETF",
+    "price": 0.655,
+    "iopv": 0.652,
+    "discount_rate": 0.46,
+    "volume": 210000,
+    "type": ""
+  },
+  {
+    "code": "512800",
+    "name": "银行ETF",
+    "price": 1.185,
+    "iopv": 1.187,
+    "discount_rate": -0.17,
+    "volume": 760000,
+    "type": ""
+  },
+  {
+    "code": "515070",
+    "name": "人工智能ETF",
+    "price": 1.31,
+    "iopv": 1.329,
+    "discount_rate": -1.43,
+    "volume": 480000,
+    "type": ""
+  },
+  {
+    "code": "159819",
+    "name": "人工智能AI ETF",
+    "price": 0.876,
+    "iopv": 0.884,
+    "discount_rate": -0.9,
+    "volume": 290000,
+    "type": ""
+  },
+  {
+    "code": "159755",
+    "name": "电池ETF",
+    "price": 0.731,
+    "iopv": 0.735,
+    "discount_rate": -0.54,
+    "volume": 330000,
+    "type": ""
+  },
+  {
+    "code": "516110",
+    "name": "汽车ETF",
+    "price": 1.052,
+    "iopv": 1.05,
+    "discount_rate": 0.19,
+    "volume": 270000,
+    "type": ""
+  },
+  {
+    "code": "159996",
+    "name": "家电ETF",
+    "price": 1.221,
+    "iopv": 1.222,
+    "discount_rate": -0.08,
+    "volume": 150000,
+    "type": ""
+  },
+  {
+    "code": "512660",
+    "name": "军工ETF",
+    "price": 0.963,
+    "iopv": 0.971,
+    "discount_rate": -0.82,
+    "volume": 420000,
+    "type": ""
+  },
+  {
+    "code": "512200",
+    "name": "房地产ETF",
+    "price": 0.588,
+    "iopv": 0.592,
+    "discount_rate": -0.68,
+    "volume": 190000,
+    "type": ""
+  },
+  {
+    "code": "511880",
+    "name": "银华日利货币ETF",
+    "price": 100.2,
+    "iopv": 100.2,
+    "discount_rate": 0.0,
+    "volume": 120000,
+    "type": "货币"
+  },
+  {
+    "code": "511010",
+    "name": "国债ETF",
+    "price": 130.5,
+    "iopv": 130.4,
+    "discount_rate": 0.08,
+    "volume": 90000,
+    "type": "债券"
+  },
+  {
+    "code": "518880",
+    "name": "黄金ETF",
+    "price": 5.85,
+    "iopv": 5.84,
+    "discount_rate": 0.17,
+    "volume": 640000,
+    "type": "商品"
+  },
+  {
+    "code": "513100",
+    "name": "纳指ETF",
+    "price": 1.785,
+    "iopv": 1.76,
+    "discount_rate": 1.42,
+    "volume": 810000,
+    "type": "跨境"
+  }
+]
