@@ -180,3 +180,6 @@ schtasks /create /tn "StockScreenerDaily" ^
 本工具输出的一切内容**仅供学习与研究参考，不构成任何投资建议或买卖推荐**。
 筛选结果不代表未来收益；数据可能滞后；估值模型基于历史数据与假设，实际价值可能偏离。
 投资有风险，包括可能损失本金。详见 `references/disclaimer.md`。
+## English
+
+**Daily A-share valuation-deviation screener.** After market close, scans the whole market across 6 dimensions: absolute undervaluation (multiples + 3-stage DCF with value-trap filter), relative undervaluation, historical percentile, sentiment events, ETF premium/discount and high-dividend. Ships Excel/Word/PPT/HTML report suites, sector valuation & fund-flow views, portfolio health (HHI), data-quality scoring and light backtesting.
