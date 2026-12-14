@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/stock-valuation-screener。阅读 SKILL.md 后，用 stock-valuation-screener 扫描今天 A 股的估值偏离机会。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/stock-valuation-screener.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 依赖见 requirements.txt · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 > A 股每日估值偏离扫描器 v3.2：收盘后扫描全市场，从 6 类维度筛选"估值偏离机会"，
 > 生成 Excel / Word / PPT / HTML 四件套报告；附热门板块估值、底部异动、主力资金监控、
 > 组合健康度、数据质量评估与轻量回测；扫描结果自动入库 SQLite 并可写入 11 类知识库，
