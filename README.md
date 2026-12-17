@@ -4,9 +4,9 @@
 
 ![封面：A 股估值 偏离扫描 — A-Share Valuation Screener](assets/cover.png)
 
-> **中文** · 六类估值偏离维度扫描全市场，生成四件套研报，并形成命中跟踪与知识回写闭环。
+> **中文** · A 股估值偏离扫描器：6 类维度每日扫描全市场，输出 Excel / Word / PPT / HTML 四件套研报与轻量回测
 >
-> **English** · Daily A-share valuation-deviation screening across six dimensions, from absolute and relative valuation to historical percentiles, events, ETF premiums and high dividends — with four report formats and hit tracking.
+> **English** · A-share valuation-deviation screener: 6 daily full-market screens, Excel / Word / PPT / HTML report suites and light backtesting
 
 **中文** · [English](#english)
 
