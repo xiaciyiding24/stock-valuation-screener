@@ -21,6 +21,9 @@ description: >-
 description_zh: "A 股每日估值偏离扫描器：收盘后扫描全市场，从 6 类估值偏离维度筛选低估机会，生成 Excel/Word/PPT/HTML 四件套报告，含热门板块、底部异动、资金监控、组合健康度、SQLite 扫描历史与 11 类知识库双向同步。"
 description_en: "A-share daily valuation deviation scanner: scans the whole market after close, screens 6 dimensions of valuation deviation, and generates Excel/Word/PPT/HTML research reports, with hot-sector analysis, bottom-anomaly monitoring, capital-flow tracking, SQLite scan history, and 11-adapter knowledge-base sync."
 tags: [股票筛选, 估值, DCF, PEG, 相对估值, 历史分位, 事件驱动, 每日扫描, Excel, Word, PPT, A股, 估值分析, 风险评分, ETF折溢价, 高股息, 红利低洼, Z-score, EV/EBITDA, DDM, 多步DCF, 情景分析, 敏感性测试, 板块偏离, 板块热力图, 板块轮动, 价值陷阱, 量化分析, 研究报告, 热门板块, 板块资金流, 龙头股, 资金流向, 主力净流入, 聪明钱, 动量信号, 融资融券, HTML报告, 组合分析, 数据质量, 回测, HHI, 行业集中度, 并行扫描, 便宜度评分, 补涨候选, 净值便宜板块, 双重信号, 偏离度评分, 热度估值象限, 资金流持续性, 量比, 换手率, 底部异动, 异动监控, 资金监控, 底部吸筹, robust z-score, 大额流入, 语音交互, TTS, STT, 知识库, 数据库, ima, dify, Obsidian, 语雀, Notion, 思源, flomo, SQLite, 扫描历史, 命中跟踪, 策略验证, 股票卡, 扫描日报]
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
 ---
 
 # A股估值偏离捕捉 v3.2

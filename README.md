@@ -226,3 +226,11 @@ schtasks /create /tn "StockScreenerDaily" ^
 **Daily A-share valuation-deviation screener.** After market close, scans the whole market across 6 dimensions: absolute undervaluation (multiples + 3-stage DCF with value-trap filter), relative undervaluation, historical percentile, sentiment events, ETF premium/discount and high-dividend. Ships Excel/Word/PPT/HTML report suites, sector valuation & fund-flow views, portfolio health (HHI), data-quality scoring and light backtesting.
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
+
+---
+
+## License / 许可
+
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
